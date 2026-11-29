@@ -71,7 +71,7 @@ onMounted(carregarVendas)
             <td>{{ venda.cliente }}</td>
             <td>{{ formatarValor(venda.valor) }}</td>
             <td>{{ formatarData(venda.data) }}</td>
-            <td>{{ venda.vendedor_nome }}</td>
+            <td>{{ venda.vendedor.nome }}</td>
             <td v-if="admin">
               <a :href="'/vendas/' + venda.id" @click.left.exact.prevent="abrirDetalhes(venda.id)">
                 Ver detalhes
